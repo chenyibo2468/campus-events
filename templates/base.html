@@ -7,6 +7,9 @@
         body { font-family: "Microsoft YaHei", sans-serif; margin: 0; background: #f4f6f8; }
         nav { background: #028090; color: #fff; padding: 14px 32px; font-size: 20px; font-weight: bold; }
         nav a { color: #fff; text-decoration: none; margin-left: 24px; font-size: 14px; font-weight: normal; }
+        nav .nav-tag { display: inline-block; margin-left: 10px; padding: 1px 10px; font-size: 13px;
+                       font-weight: normal; vertical-align: middle; border-radius: 10px;
+                       border: 1px solid rgba(255,255,255,.55); background: rgba(255,255,255,.15); }
         .wrap { max-width: 860px; margin: 24px auto; }
         .flash { padding: 12px 18px; border-radius: 6px; margin-bottom: 16px; }
         .flash.success { background: #e3f2e7; color: #2e7d32; }
@@ -25,7 +28,7 @@
     {% block head %}{% endblock %}
 </head>
 <body>
-    <nav>中国传媒大学 · 校园活动报名系统
+    <nav>中国传媒大学 · 校园活动报名系统<span class="nav-tag">26数科1班</span>
         <a href="{{ url_for('index') }}">首页</a>
     </nav>
     <div class="wrap">
